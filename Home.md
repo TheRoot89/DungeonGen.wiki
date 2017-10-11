@@ -5,8 +5,8 @@ Let's start by setting up our working environment [[here|Setting-up-the-workspac
 
 Content:
 ## Helpers:
-* [Setting up the workspace](https://github.com/TheRoot89/DungeonGen/wiki/Setting-up-the-workspace#eclipse)
+* [[Setting up the workspace|Setting-up-the-workspace]]
 
 ## Modules:
-* [PassageWay module](https://github.com/TheRoot89/DungeonGen/wiki/PassageWay-module)
+* [[PassageWay module|PassageWay-module]]
 * Please add new stuff!
