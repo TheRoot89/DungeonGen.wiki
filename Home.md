@@ -2,8 +2,9 @@
 This is the place to come for the lost and fallen to seek enlightenment!
 
 Let's start by setting up our working environment [[here|Setting-up-the-workspace]]!
+Handling the plugin in-game is described [[here|How to use the plugin in MC]].
 
-Content:
+# Content:
 ## Helpers:
 * [[Setting up the workspace|Setting-up-the-workspace]]
 
