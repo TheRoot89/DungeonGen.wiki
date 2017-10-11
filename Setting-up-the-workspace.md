@@ -10,7 +10,7 @@ Eclipse is a powerful and versatile Integrated Development Environment (IDE) for
     4. Select "Remote System Explorer End-User Runtime" and click through the dialogue (eventually restarting eclipse).
 
 Here is an example of how the workspace could look like:
-![](/images/eclipse_example.png)
+[[/images/eclipse_example.png|Example Workspace]]
 
 # GitHub
 
