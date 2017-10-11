@@ -7,7 +7,7 @@ Handling the plugin in-game is described [[here|How to use the plugin in MC]].
 # Content:
 ## Helpers:
 * [[Setting up the workspace|Setting-up-the-workspace]]
-[[Setting up our server|Setting-up-our-server]]
+* [[Setting up our server|Setting-up-our-server]]
 
 ## Modules:
 * [[PassageWay module|PassageWay-module]]
