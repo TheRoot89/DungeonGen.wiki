@@ -11,7 +11,7 @@ Eclipse is a powerful and versatile Integrated Development Environment (IDE) for
 
 Here is an example of how the workspace could look like: (enlarge via right-click->show image)
 [[/images/eclipse_example.png|Example Workspace]]
-In order to have all the windows (called views), for example to display the FTP server's content, you will have to activate some via the 'Window/Show View/...' and then rearrange everything as suits your needs best.
+In order to have all the windows (called views), for example to display the FTP server's content in the bottom left, you will have to activate some via the 'Window/Show View/...' and then rearrange everything as suits your needs best.
 
 ## GitHub
 
