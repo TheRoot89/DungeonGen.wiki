@@ -1,8 +1,8 @@
-# Eclipse
+## Eclipse
 Eclipse is a powerful and versatile Integrated Development Environment (IDE) for practically any programming language, but based in Java.
 1. Download and install Eclipse from [here](https://www.eclipse.org/downloads/).
 
-# Eclipse plugins
+## Eclipse plugins
 * Our online server's files are accessible via FTP (file transfer protocol). Eclipse offers FTP integration:
     1. Go to Help/Install New Software...
     2. Select the eclipse Oxygen Source in the "Work with:" dropdown list.
@@ -12,5 +12,5 @@ Eclipse is a powerful and versatile Integrated Development Environment (IDE) for
 Here is an example of how the workspace could look like: (enlarge via right-click->show image)
 [[/images/eclipse_example.png|Example Workspace]]
 
-# GitHub
+## GitHub
 
