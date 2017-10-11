@@ -5,7 +5,7 @@ Let's start by setting up our working environment [[/Setting-up-the-workspace.md
 
 Content:
 ## Helpers:
-* [[/Setting-up-the-workspace.md]]
+* [Setting up the workspace](/Setting-up-the-workspace.md)
 
 ## Modules:
 * [PassageWay module](https://github.com/TheRoot89/DungeonGen/wiki/PassageWay-module)
