@@ -4,13 +4,14 @@ Eclipse is a powerful and versatile Integrated Development Environment (IDE) for
 
 ## Eclipse plugins
 * Our online server's files are accessible via FTP (file transfer protocol). Eclipse offers FTP integration:
-    1. Go to Help/Install New Software...
+    1. Go to 'Help/Install New Software...'
     2. Select the eclipse Oxygen Source in the "Work with:" dropdown list.
     3. Filter the results by entering "remote" in the line above them.
     4. Select "Remote System Explorer End-User Runtime" and click through the dialogue (eventually restarting eclipse).
 
 Here is an example of how the workspace could look like: (enlarge via right-click->show image)
 [[/images/eclipse_example.png|Example Workspace]]
+In order to have all the windows (called views), for example to display the FTP server's content, you will have to activate some via the 'Window/Show View/...' and then rearrange everything as suits your needs best.
 
 ## GitHub
 
