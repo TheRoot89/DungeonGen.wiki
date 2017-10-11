@@ -8,3 +8,12 @@
     * from a fixed dungeon entry,
     * or generated anywhere.
 * A Highscore to track performance of the group
+
+## Next planned features
+* Counting Highscores
+* Difficulty settings
+* Starting gear
+* Loot
+* Experience
+* Settings changeable interactively within the entry area
+* See [Project page](https://github.com/TheRoot89/DungeonGen/projects) of this repository
