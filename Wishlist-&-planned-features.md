@@ -9,6 +9,8 @@
     * or generated anywhere.
 * A Highscore to track performance of the group
 
+***
+
 ## Next planned features
 * Counting Highscores
 * Difficulty settings
