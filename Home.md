@@ -13,3 +13,6 @@ Handling the plugin in-game is described [[here|How to use the plugin in MC]].
 ## Modules:
 * [[PassageWay module|PassageWay-module]]
 * Please add new stuff!
+
+## Game design:
+* [[Wishlist & planned features|Wishlist-&-planned-features]]
