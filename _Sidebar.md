@@ -1,3 +1,5 @@
+[[Home|Home]]
+
 ## Helpers:
 * [[Setting up the workspace|Setting-up-the-workspace]]
 * [[Setting up our server|Setting-up-our-server]]
@@ -6,3 +8,6 @@
 ## Modules:
 * [[PassageWay module|PassageWay-module]]
 * Please add new stuff!
+
+## Game design:
+* [[Wishlist & planned features|Wishlist-and-planned-features]]
