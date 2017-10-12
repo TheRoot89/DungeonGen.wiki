@@ -12,7 +12,11 @@ Eclipse is a powerful and versatile Integrated Development Environment (IDE) for
 
 Here is an example of how the workspace could look like: (enlarge via right-click->show image)
 [[/images/eclipse_example.png|Example Workspace]]
-In order to have all the windows (called views), for example to display the FTP server's content in the bottom left, you will have to activate some via the 'Window/Show View/...' and then rearrange everything as suits your needs best.
+In order to have all the windows (called views), for example to display the FTP server's content in the bottom left, you will have to activate some via the 'Window/Show View/...' and then rearrange everything as suits your needs best. Also, via 'Window/Perspective/Customize Perspective' you have to active 'Git' by setting a hook there. This will the handy toolbar buttons for Git appear in the top icon row.
 
 ## GitHub
+We use GitHub to keep track of our files in a so-called repository and provide other usefull stuff, like tracking ideas and ToDos and provide the Wiki.  
+In order to contribute to the project, you have to create an account and be made a contributor to the repository by the owner. You then have the full rights to modify everything here :)
 
+## Setting up the project using Git
+TODO
