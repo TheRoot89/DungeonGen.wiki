@@ -11,3 +11,4 @@
 
 ## Game design:
 * [[Wishlist & planned features|Wishlist-and-planned-features]]
+* [[Implemented so far|Implemented-so-far]]
