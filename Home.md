@@ -17,3 +17,6 @@ Handling the plugin in-game is described [[here|How to use the plugin in MC]].
 ## Game design:
 * [[Wishlist & planned features|Wishlist-and-planned-features]]
 * [[Implemented so far|Implemented-so-far]]
+
+## Links:
+* [Server hoster (Host Unlimited)](https://intern.host-unlimited.de/member.php?eP=memberGameserverView&id=89044)
