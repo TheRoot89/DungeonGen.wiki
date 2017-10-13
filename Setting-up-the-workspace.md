@@ -35,5 +35,5 @@ You can download (called 'clone') and work on the repository directly in eclipse
 8. In that next wizard, select "Java project".
 9. Name the project, e.g. 'DungeonGen', set the same location that you set when cloning from Git, and leave the rest like it is.
 10. Next is the build setup. Building is the process of making a program from the textual sources you provide. As our source code relies on the work (code) of others, e.g. the 'Bukkit API', we have to show Eclipse where that code is. So, in the "Libraries" Tab, make sure the .jar files of "WorldEdit" and "Spigot" are present in the list ("Add JAR"), next to the code Java itself already provides with the "JRE System Library". If you set the project path to the same as the path we imported the sources from git to, there will already be entries. Delelete the .jar files for "DungeonGen" (we cannot use our own results) and "FastAsyncWorldEdit" (this just improves WorldEdit) via 'Remove'. This should then look like this (Version numbers may change):
-[[/images/build_settings.png =250x|Build Settings]]
+[[/images/build_settings.png|Build Settings]]
 Hit Finish and you are done! Contact TheRoot89 if something goes wrong. :)
