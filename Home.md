@@ -1,5 +1,5 @@
 # Welcome to the DungeonGen wiki!
-This is the place to come for the lost and fallen to seek enlightenment!
+This is the place to come for the lost and fallen to find enlightenment! (As long as someone already enlighted put his knowledge here.)
 
 Let's start by setting up our working environment [[here|Setting-up-the-workspace]]!  
 Handling the plugin in-game is described [[here|How to use the plugin in MC]].
