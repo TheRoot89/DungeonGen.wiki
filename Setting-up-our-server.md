@@ -20,7 +20,7 @@ Add the server by clicking the "Define connection" icon in the new view. Select 
 
 ### Server Files ###
 Under "gameserver/MCVANILLA" you can find the servers files, most importantly:
-* minecraft_server.jar:  This is the current spigot server jar, renamed so the 'start' button of the hoster can find it.
-* plugins/:  The folder where our plugins, next to the ones we use has to go for the server to find and start it.
-* plugins/ProjectXXX/:  At the moment this is the place to put all the module schematics and .yml files describing them.
-* plugins/ProjectXXX/config.yml:  The configuration file for our plugin. At the moment this the place to list which modules should be included when generating a new dungeon.
+* _minecraft_server.jar_:  This is the current spigot server jar, renamed so the 'start' button of the hoster can find it.
+* _plugins/_:  The folder where our plugins, next to the ones we use has to go for the server to find and start it.
+* _plugins/ProjectXXX/_:  At the moment this is the place to put all the module schematics and .yml files describing them.
+* _plugins/ProjectXXX/config.yml_:  The configuration file for our plugin. At the moment this the place to list which modules should be included when generating a new dungeon.
