@@ -8,7 +8,7 @@ You are highly invited to take part! If you don't feel confident in adding or im
 
 ### [Projects](https://github.com/TheRoot89/DungeonGen/projects):
 For each repository here it is possible to add 'projects'. These cover a group of tasks in development - we for example have the 'add features' project, where we want to track ideas and tasks to improve the plugin.  
-Each project consists of board, where cards of any content may be arranges in custom columns. Our idea is to use this to keep track of ideas, see which ones are being worked on and which ones are done.
+Each project consists of board, where cards of any content may be arranges in custom columns. Our idea is to use this to keep track of ideas, see which ones are being worked on and which ones are done. Go ahead and add something if you have an idea! 😃 
 
 ### [Issues](https://github.com/TheRoot89/DungeonGen/issues):
 Issues are related to the cards in the projects sections. Cards may be converted to issues by an option in the right-click-menu. It is then listed in the "Issues" section and my be further described, discussed via comments, assigned a person responsible etc. Issues can also be created directly from the [issues tab](https://github.com/TheRoot89/DungeonGen/issues).  
