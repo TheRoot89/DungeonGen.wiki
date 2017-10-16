@@ -11,6 +11,7 @@ Handling the plugin in-game is described [[here|How to use the plugin in MC]].
 * [[Setting up our server|Setting-up-our-server]]
 * [[Software change process|Software-change-process]]
 * [[How to use the plugin in MC|How-to-use-the-plugin-in-MC]]
+* [[Repository file overview|Repository-file-overview]]
 
 ## Modules:
 * [[PassageWay module|PassageWay-module]]
