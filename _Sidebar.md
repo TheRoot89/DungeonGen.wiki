@@ -4,7 +4,9 @@
 * [[How we use GitHub|How-we-use-GitHub]]
 * [[Setting up the workspace|Setting-up-the-workspace]]
 * [[Setting up our server|Setting-up-our-server]]
+* [[Software change process|Software-change-process]]
 * [[How to use the plugin in MC|How-to-use-the-plugin-in-MC]]
+* [[Repository file overview|Repository-file-overview]]
 
 ## Modules:
 * [[PassageWay module|PassageWay-module]]
@@ -13,3 +15,6 @@
 ## Game design:
 * [[Wishlist & planned features|Wishlist-and-planned-features]]
 * [[Implemented so far|Implemented-so-far]]
+
+## Links:
+* [Server hoster (Host Unlimited)](https://intern.host-unlimited.de/member.php?eP=memberGameserverView&id=89044)
