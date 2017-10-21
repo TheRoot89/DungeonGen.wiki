@@ -6,6 +6,7 @@
 * [[Setting up our server|Setting-up-our-server]]
 * [[Software change process|Software-change-process]]
 * [[How to use the plugin in MC|How-to-use-the-plugin-in-MC]]
+  * [[Creating new Modules|Creating-new-Modules]]
 * [[Repository file overview|Repository-file-overview]]
 
 ## Modules:
