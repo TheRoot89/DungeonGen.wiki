@@ -27,3 +27,10 @@ Then add a short message describing you changes at the right (e.g. 'Initial impl
   * Online server: This is hopefully already running. If not, go to the hoster web-interface and start it up. For changing files you have to use FTP.
   * Local server: The repo already contains all files needed for a local server in it's "Server_files" folder. Just copy that folder somewhere (a lot of files will be created, so it is better to not run it in your project folder) and click the "start.bat". A console should open explaining what the server does.
 1. Testing:
+  1. Just start your MC and join the server you test on. For you local server the address always is "localHost".
+  1. If you changed our plugin, type `/reload` to tell the server to start all plugins anew.
+  1. Use the plugin as intended and see whether you new features or content works as intended.
+1. Proper debugging:
+Sometimes it is not easy to see what is going wrong in the code. You will need more insight what is happening while it is executed:
+  * Error messages and debug output: If a real error in the code happens (like a .yml is not written correctly) the plugin will crash (be stopped by the server) and the according error output is printed to the console. You may need some help with this initially, but you can find the point where things went wrong and even read out the file and line number in the source code where things went wrong. At this point you will often see that you, for example, mistyped something.
+  * Debgging: TODO
