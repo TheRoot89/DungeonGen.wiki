@@ -18,5 +18,12 @@ Here a list of all added or changed files since the last commit is kept. You the
 Then add a short message describing you changes at the right (e.g. 'Initial implementation') and click on "Commit and Push". By pushing as well as commiting you upload these changes to the server as well - you commit will then be visible as code and in the [network graph](https://github.com/TheRoot89/DungeonGen/network).
 
 ## 4. Test your code
-* This is an important step - everyone makes mistakes (i.e. creates 'Bugs') and we should try to find as many of them as possible before we add our new code or content back to the main 'master' branch.  
-TODO
+* This is an important step - everyone makes mistakes (i.e. creates 'Bugs') and we should try to find as many of them as possible before we add our new code or content back to the main 'master' branch. The goal is, that the master branch contains no bugs :)
+1. Getting the new server files:
+  * If you made changes to the code, you have to create the new .jar file of our plugin and add it to the "Plugins/" folder of the server. This is done by right-clicking the project's name in the project explorer, choosing "Export" and then selecting the Jar-file option. You may enter the final you location you need the file to be as the target path, which will also be saved by eclipse for later. Click finish.
+  * If you only added rooms, the .jar file is the same. But you have to copy over you new or modified files to the server's "plugins/ProjectXXX/" folder.
+1. Running the server:
+  * You do not have to stop the server for adding or changing files. These were loaded when the server started and are not in use while it runs.
+  * Online server: This is hopefully already running. If not, go to the hoster web-interface and start it up. For changing files you have to use FTP.
+  * Local server: The repo already contains all files needed for a local server in it's "Server_files" folder. Just copy that folder somewhere (a lot of files will be created, so it is better to not run it in your project folder) and click the "start.bat". A console should open explaining what the server does.
+1. Testing:
