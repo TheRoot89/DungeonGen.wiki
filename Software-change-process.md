@@ -22,15 +22,21 @@ Then add a short message describing you changes at the right (e.g. 'Initial impl
 1. Getting the new server files:
   * If you made changes to the code, you have to create the new .jar file of our plugin and add it to the "Plugins/" folder of the server. This is done by right-clicking the project's name in the project explorer, choosing "Export" and then selecting the Jar-file option. You may enter the final you location you need the file to be as the target path, which will also be saved by eclipse for later. Click finish.
   * If you only added rooms, the .jar file is the same. But you have to copy over you new or modified files to the server's "plugins/ProjectXXX/" folder.
-1. Running the server:
+2. Running the server:
   * You do not have to stop the server for adding or changing files. These were loaded when the server started and are not in use while it runs.
   * Online server: This is hopefully already running. If not, go to the hoster web-interface and start it up. For changing files you have to use FTP.
   * Local server: The repo already contains all files needed for a local server in it's "Server_files" folder. Just copy that folder somewhere (a lot of files will be created, so it is better to not run it in your project folder) and click the "start.bat". A console should open explaining what the server does.
-1. Testing:
+3. Testing:
   1. Just start your MC and join the server you test on. For you local server the address always is "localHost".
   1. If you changed our plugin, type `/reload` to tell the server to start all plugins anew.
   1. Use the plugin as intended and see whether you new features or content works as intended.
-1. Proper debugging:
+### Proper debugging:
 Sometimes it is not easy to see what is going wrong in the code. You will need more insight what is happening while it is executed:
   * Error messages and debug output: If a real error in the code happens (like a .yml is not written correctly) the plugin will crash (be stopped by the server) and the according error output is printed to the console. You may need some help with this initially, but you can find the point where things went wrong and even read out the file and line number in the source code where things went wrong. At this point you will often see that you, for example, mistyped something.
-  * Debgging: TODO
+  * Debugging: TODO
+
+## 5. Merging your code with 'master'
+You will probably create one or more 'commits' while you find and correct bugs. As soon as you think everything is working as it should (be sure to also test whether your code works in special cases!), you can request to have it added to the main development branch, 'master'. This 
+* Upload your development branch by 'pushing' to our online repo. In the network graph, you will then see your latest commit as the tip of your branch, running in parallel to the mater branch.
+* To request a merge, go to [Pull requests](https://github.com/TheRoot89/DungeonGen/pulls) and create a new Pull request with "master" as 'base'. It is a bit tedious to describe all the things possible when merging here, so just go ahead and ask someone to go through the process with you :)
+* After the merge (new files are added, changes are inserted in the code), you will see in the network graph, that your branch now flows into the main branch. When everything works fine after a while, you may delete the development branch you used altogether from the branches overview [here](https://github.com/TheRoot89/DungeonGen/branches).
