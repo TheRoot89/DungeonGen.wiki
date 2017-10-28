@@ -3,7 +3,7 @@ Eclipse is a powerful and versatile Integrated Development Environment (IDE) for
 1. Download and install Eclipse from [here](https://www.eclipse.org/downloads/).
 2. You will also need to install the latest [Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (Development Kit).
 3. Install Minecraft, also check the Version you use there - we are currently on 1.12.2.
-4. Follow the steps described below under [['Setting up the project'|Setting-up-the-workspace#setting-up-the-project-using-git]] to get source code and start
+4. Follow the steps described below under [['Setting up the project using Git'|Setting-up-the-workspace#setting-up-the-project-using-git]] to get source code
 5. Configure Eclipse to suit you needs, following the steps in the next section.
 
 ## Eclipse plugins
