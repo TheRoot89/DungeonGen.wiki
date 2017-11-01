@@ -23,7 +23,7 @@ Then add a short message describing you changes at the right (e.g. 'Initial impl
   * If you made changes to the code, you have to create the new .jar file of our plugin and add it to the "Plugins/" folder of the server. This is done by right-clicking the project's name in the project explorer, choosing "Export" and then selecting the Jar-file option. You may enter the final you location you need the file to be as the target path, which will also be saved by eclipse for later. Click finish.
   * If you only added rooms, the .jar file is the same. But you have to copy over you new or modified files to the server's "plugins/ProjectXXX/" folder.
 2. Running the server:
-  * You do not have to stop the server for adding or changing files. These were loaded when the server started and are not in use while it runs.
+  * You do not have to stop the server for adding or changing files. These were loaded when the server started and are not in use while the server runs. The files may thus be replaced any time.
   * Online server: This is hopefully already running. If not, go to the hoster web-interface and start it up. For changing files you have to use FTP.
   * Local server: The repo already contains all files needed for a local server in it's "Server_files" folder. Just copy that folder somewhere (a lot of files will be created, so it is better to not run it in your project folder) and click the "start.bat". A console should open explaining what the server does.
 3. Testing:
@@ -32,8 +32,11 @@ Then add a short message describing you changes at the right (e.g. 'Initial impl
   1. Use the plugin as intended and see whether you new features or content works as intended.
 ### Proper debugging:
 Sometimes it is not easy to see what is going wrong in the code. You will need more insight what is happening while it is executed:
-  * Error messages and debug output: If a real error in the code happens (like a .yml is not written correctly) the plugin will crash (be stopped by the server) and the according error output is printed to the console. You may need some help with this initially, but you can find the point where things went wrong and even read out the file and line number in the source code where things went wrong. At this point you will often see that you, for example, mistyped something.
-  * Debugging: TODO
+  * Error messages and debug output: If a real error in the code happens (like a .yml is not written correctly) the plugin will crash (be stopped by the server) and the according error output is printed to the console. You may need some help with this initially, but you can find the point where things went wrong and even read out the file and line number in the source code where things went wrong. At this point you will often see that you, for example, mistyped something. TODO: add image of error message
+  * Debugging:
+    * This is the process of being able to go through your code step by step and see how things (including variables/objects) change. In a normal program, which would then be started through Eclipse, you would click the 'Bug' icon and set so-called 'Breackpoints' to certain lines (right-click in the area left of the line number and "Toggle Breackpoint"). The code execution would then stop at the breakpoint line and show you the state of the program at that point in time. To see the eclipse views that list e.g. variables, you have to switch to the 'Debug perspective' (again a bug icon amongst the icon for the java perspective you are used to).
+Since we cannot start the plugin from eclipse alone (without the minecraft server), we have to 'hook' into the execution of the plugin. Luckily, there is a command while starting a given java application that provides such a hook.
+    * Setup in eclipse: Go to the small arrow next to the Debug button and select "Debug Configurations". 
 
 ## 5. Merging your code with 'master'
 You will probably create one or more 'commits' while you find and correct bugs. As soon as you think everything is working as it should (be sure to also test whether your code works in special cases!), you can request to have it added to the main development branch, 'master'. This 
