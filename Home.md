@@ -15,7 +15,8 @@ Handling the plugin in-game is described [[here|How to use the plugin in MC]].
 * [[Repository file overview|Repository-file-overview]]
 
 ## Modules:
-* [[PassageWay module|PassageWay-module]]
+* [[Module placement system|Module-placement-system]]
+  * [[PassageWay module|PassageWay-module]]
 * Please add new stuff!
 
 ## Game design:
