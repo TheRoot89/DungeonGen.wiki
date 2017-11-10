@@ -10,7 +10,8 @@
 * [[Repository file overview|Repository-file-overview]]
 
 ## Modules:
-* [[PassageWay module|PassageWay-module]]
+* [[Module placement system|Module-placement-system]]
+  * [[PassageWay module|PassageWay-module]]
 * Please add new stuff!
 
 ## Game design:
@@ -19,3 +20,4 @@
 
 ## Links:
 * [Server hoster (Host Unlimited)](https://intern.host-unlimited.de/member.php?eP=memberGameserverView&id=89044)
+* [Building Spigot from source code](https://www.spigotmc.org/wiki/buildtools/)
