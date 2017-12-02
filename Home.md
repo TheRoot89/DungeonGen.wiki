@@ -14,10 +14,10 @@ Handling the plugin in-game is described [[here|How to use the plugin in MC]].
   * [[Creating new Modules|Creating-new-Modules]]
 * [[Repository file overview|Repository-file-overview]]
 
-## Modules:
+## Implementation:
 * [[Module placement system|Module-placement-system]]
   * [[PassageWay module|PassageWay-module]]
-* Please add new stuff!
+* [[Class diagram|Class-diagram]]
 
 ## Game design:
 * [[Wishlist & planned features|Wishlist-and-planned-features]]
