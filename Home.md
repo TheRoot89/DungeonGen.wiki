@@ -1,4 +1,4 @@
-# Welcome to the DungeonGen wiki!
+# Welcome to the DunGen wiki!
 This is the place to come for the lost and fallen to find enlightenment! (As long as someone already enlightened put his knowledge here.)
 
 Let's start by setting up our working environment [[here|Setting-up-the-workspace]]!  
