@@ -2,7 +2,8 @@
 This is the place to come for the lost and fallen to find enlightenment! (As long as someone already enlightened put his knowledge here.)
 
 Let's start by setting up our working environment [[here|Setting-up-the-workspace]]!  
-Handling the plugin in-game is described [[here|How to use the plugin in MC]].
+Handling the plugin in-game is described [[here|How to use the plugin in MC]].  
+We now have JavaDocs: [[Documentation|https://theroot89.github.io/DungeonGen/]]
 
 # Content:
 ## Helpers:
