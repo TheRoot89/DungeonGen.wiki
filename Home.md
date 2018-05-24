@@ -5,6 +5,8 @@ Let's start by setting up our working environment [[here|Setting-up-the-workspac
 Handling the plugin in-game is described [[here|How to use the plugin in MC]].  
 We now have JavaDocs: [[Documentation|https://theroot89.github.io/DungeonGen/]]
 
+What page or topic would be helpful for you? -> Leave your idea [[here|Topic-Wishlist]]!
+
 # Content:
 ## Helpers:
 * [[How we use GitHub|How-we-use-GitHub]]
